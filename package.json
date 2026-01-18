@@ -1,0 +1,17 @@
+{
+  "name": "bubbsters-proxy",
+  "version": "1.0.0",
+  "description": "HTTP/HTTPS proxy server for tunneling traffic",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "dev": "node main.js"
+  },
+  "keywords": ["proxy", "tunnel", "http"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "http-proxy": "^1.18.1",
+    "express": "^4.18.2"
+  }
+}
